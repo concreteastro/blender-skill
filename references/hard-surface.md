@@ -1,6 +1,6 @@
 # Hard surface and vehicle modelling
 
-Mechanical props, sci-fi, industrial, weapons, robots, vehicles. For a GTA V vehicle, `fivem-vehicle-pipeline` wins on
+Mechanical props, sci-fi, industrial, weapons, robots, vehicles. For a GTA V vehicle, `fivem-vehicle-workflow` wins on
 object names, bones, LOD split, lights, glass and collision; use this file for form and surface work only.
 
 ## Principles

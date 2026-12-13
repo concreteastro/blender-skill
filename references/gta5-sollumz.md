@@ -1,8 +1,8 @@
 # GTA V assets from Blender (Sollumz)
 
 Facts every GTA V model needs, whether it is a vehicle, a prop or an MLO. Props and the build-from-code audits: then
-`fivem-prop-workflow`. Vehicles: then `fivem-vehicle-pipeline`
-(Rockstar's vehicle conventions, CodeWalker dump tools). Interiors: then `fivem-mlo-pipeline`. Rockstar's way is the
+`fivem-prop-workflow`. Vehicles: then `fivem-vehicle-workflow`
+(Rockstar's vehicle conventions, CodeWalker dump tools). Interiors: then `fivem-mlo-workflow`. Rockstar's way is the
 default; check a vanilla asset instead of guessing.
 
 ## Sollumz export
@@ -49,7 +49,7 @@ default; check a vanilla asset instead of guessing.
 - Two routes. **Sollumz 2.8+** (2.9.1 current, Nov 2026) imports and exports gen8 and gen9 binaries directly (via
   the optional PyMateria, Windows only): pick the target in the export settings, then still verify as below. YMAP and
   YCD still go through CodeWalker XML. **Classic:** export CodeWalker XML from Sollumz,
-  convert XML to gen8 binaries (CodeWalker, or `mapscan xml2bin` from the `fivem-mlo-pipeline` skill), then
+  convert XML to gen8 binaries (CodeWalker, or `mapscan xml2bin` from the `fivem-mlo-workflow` skill), then
   `AlchemistCli -f <in> <out>` to gen9 (Enhanced wants ydr v159). Retry a failed file once with `--relaxed`. Gen9 files
   go in `stream_enhanced/`.
 - Editing a resource that is already gen9: round trip through a temp legacy stream (`AlchemistCli --reverse -f
