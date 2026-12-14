@@ -18,15 +18,20 @@ needs Blender Lab's MCP add-on.
    `blender --background --factory-startup --python-exit-code 1 file.blend --python script.py -- <your args>`.
    - `--python-exit-code 1`, or a script error still exits 0.
    - `--factory-startup` ignores saved prefs for reproducible runs, but it also disables add-ons: drop it when the
-     script needs Sollumz.
+     script needs Sollumz, Seams to Sewing Pattern, Export Paper Model, MPFB2, or Rigify-enabled prefs.
    - Read your own args with `sys.argv[sys.argv.index("--") + 1:]`.
    - Save with `bpy.ops.wm.save_mainfile()` (or `save_as_mainfile(filepath=...)` to keep the original).
    - Clear any project `PYTHONPATH` before launching Blender.
    - Never run scripts in a .blend you didn't make without `--disable-autoexec`.
 3. **Look at the result.** A render you have actually viewed is the check (Preview renders below).
+   Organic / fursuit: ortho front/side/back **next to the signed turnaround**, not a cinematic beauty pass.
    Write scripts to files with Write/Edit: shell heredocs (Git Bash on Windows especially) can eat backslashes.
 4. **Before you hand back**, run the `stop-check` skill (if installed): every script error, bad render and
    half-finished edit fixed, or listed as open with a reason and who decides.
+
+Organic characters (humanoid, creature, fursona, fursuit, costume) use **Skin** / **Metaball** / **Voxel Remesh**, not
+stacked primitives and boolean soup — see [references/characters.md](references/characters.md). Metaballs are stuffed
+**body** only; the face is sockets + follow-me cups, or a CC0 head reshaped to the sheet.
 
 ## bpy essentials (the parts that bite)
 
@@ -102,6 +107,7 @@ bpy.ops.export_scene.fbx(filepath="//out/asset.fbx", use_selection=True, use_mes
 | Hard surface, mechanical props, vehicles (generic) | [references/hard-surface.md](references/hard-surface.md) |
 | Photoreal materials, PBR values, scan cleanup, baking, ORM, atlases, decals | [references/pbr-texturing.md](references/pbr-texturing.md) |
 | Anything exported to GTA V with Sollumz (vehicles, props, MLOs, peds) | [references/gta5-sollumz.md](references/gta5-sollumz.md), then `fivem-prop-workflow` (props, and the build-from-code audits), `fivem-vehicle-workflow` (vehicles), `fivem-mlo-workflow` (interiors) or `fivem-ped-workflow` (peds and clothing) |
+| Character, creature, fursona, fursuit, organic base mesh | [references/characters.md](references/characters.md) |
 
 For GTA work, Rockstar's conventions override the generic references (names, LODs, texture layout).
 
