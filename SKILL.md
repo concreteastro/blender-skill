@@ -25,6 +25,8 @@ needs Blender Lab's MCP add-on.
    - Never run scripts in a .blend you didn't make without `--disable-autoexec`.
 3. **Look at the result.** A render you have actually viewed is the check (Preview renders below).
    Write scripts to files with Write/Edit: shell heredocs (Git Bash on Windows especially) can eat backslashes.
+4. **Before you hand back**, run the `stop-check` skill (if installed): every script error, bad render and
+   half-finished edit fixed, or listed as open with a reason and who decides.
 
 ## bpy essentials (the parts that bite)
 
