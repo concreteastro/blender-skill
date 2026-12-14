@@ -20,6 +20,7 @@ These skills point at each other by name; install the ones you need:
 - [fivem-prop-workflow](https://github.com/cuppacodes/fivem-prop-workflow)
 - [fivem-vehicle-workflow](https://github.com/cuppacodes/fivem-vehicle-workflow)
 - [fivem-mlo-workflow](https://github.com/cuppacodes/fivem-mlo-workflow)
+- [fivem-ped-workflow](https://github.com/cuppacodes/fivem-ped-workflow)
 
 Rockstar's way is the default: check a vanilla asset instead of guessing. Keep game dumps out of repos (they are
 Rockstar's data).

@@ -1,6 +1,6 @@
 ---
 name: blender
-description: Blender 5.x work driven by Claude - modelling, procedural geometry (bpy, bmesh, modifiers), materials, rendering and preview renders (Cycles, EEVEE, cameras, lights, turntables, batch renders), hard surface modelling (booleans, bevels, panel lines, greebles, weighted normals), vehicle modelling, photoreal PBR materials and scan cleanup, UV unwrapping and packing, texture baking (normal, AO, curvature, vertex colours, ORM packing, atlases, decals), glTF / FBX / OBJ / USD export, the 4.x-5.2 API changes old scripts trip on, and the Sollumz / GTA V asset facts every GTA model needs. Uses the Blender MCP in the live Blender first, headless bpy scripts as the fallback. Use for any Blender task; GTA props also load fivem-prop-workflow, vehicles fivem-vehicle-workflow, MLOs fivem-mlo-workflow.
+description: Blender 5.x work driven by Claude - modelling, procedural geometry (bpy, bmesh, modifiers), materials, rendering and preview renders (Cycles, EEVEE, cameras, lights, turntables, batch renders), hard surface modelling (booleans, bevels, panel lines, greebles, weighted normals), vehicle modelling, photoreal PBR materials and scan cleanup, UV unwrapping and packing, texture baking (normal, AO, curvature, vertex colours, ORM packing, atlases, decals), glTF / FBX / OBJ / USD export, the 4.x-5.2 API changes old scripts trip on, and the Sollumz / GTA V asset facts every GTA model needs. Uses the Blender MCP in the live Blender first, headless bpy scripts as the fallback. Use for any Blender task; GTA props also load fivem-prop-workflow, vehicles fivem-vehicle-workflow, MLOs fivem-mlo-workflow, peds and clothing fivem-ped-workflow.
 ---
 
 # Blender
@@ -99,7 +99,7 @@ bpy.ops.export_scene.fbx(filepath="//out/asset.fbx", use_selection=True, use_mes
 |---|---|
 | Hard surface, mechanical props, vehicles (generic) | [references/hard-surface.md](references/hard-surface.md) |
 | Photoreal materials, PBR values, scan cleanup, baking, ORM, atlases, decals | [references/pbr-texturing.md](references/pbr-texturing.md) |
-| Anything exported to GTA V with Sollumz (vehicles, props, MLOs) | [references/gta5-sollumz.md](references/gta5-sollumz.md), then `fivem-prop-workflow` (props, and the build-from-code audits), `fivem-vehicle-workflow` (vehicles) or `fivem-mlo-workflow` (interiors) |
+| Anything exported to GTA V with Sollumz (vehicles, props, MLOs, peds) | [references/gta5-sollumz.md](references/gta5-sollumz.md), then `fivem-prop-workflow` (props, and the build-from-code audits), `fivem-vehicle-workflow` (vehicles), `fivem-mlo-workflow` (interiors) or `fivem-ped-workflow` (peds and clothing) |
 
 For GTA work, Rockstar's conventions override the generic references (names, LODs, texture layout).
 
