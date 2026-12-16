@@ -127,7 +127,7 @@ bpy.ops.object.mode_set(mode='OBJECT')
 | Map | Colour space | Notes |
 |---|---|---|
 | Base colour | sRGB | no AO baked in |
-| Normal | Non-Color | Blender bakes OpenGL (+Y); Unity is OpenGL, Unreal wants DirectX (flip G). Blender 5.1+ Normal Map node reads either. GTA: compare with a vanilla map in game (bumps showing as dents = flip G) |
+| Normal | Non-Color | Blender bakes OpenGL (+Y); Unity is OpenGL, Unreal wants DirectX (flip G). Blender 5.1+ Normal Map node reads either. GTA V / FiveM: DirectX (flip G). Sollumz inverts green to preview, and vanilla weapon maps only add up as height fields with green down |
 | Roughness / metallic / AO / height | Non-Color | single channel |
 | Emission | sRGB | mask-based |
 | ORM | Non-Color | R = AO, G = roughness, B = metallic (Unreal); some Unity shaders differ |
