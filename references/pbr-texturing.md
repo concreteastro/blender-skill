@@ -3,6 +3,8 @@
 For GTA V assets, texture names, dictionaries and shaders follow [gta5-sollumz.md](gta5-sollumz.md) and Rockstar's
 conventions; the values and bake workflow below still apply.
 
+**Texture cap (user rule, every asset): no texture you ship is larger than 1024x1024.** Get sharpness from a densely packed atlas (pack by part shape, share mirrored halves, leave no empty space), never from a bigger file.
+
 ## Real-world scale
 
 1 unit = 1 m. Apply scale, then check `obj.dimensions` against known sizes and keep a scale reference in the scene:
@@ -57,7 +59,7 @@ albedo doesn't mean low roughness; never saturated colours without a reference.
 | Far | albedo + roughness |
 | Background | decals / cards |
 
-Cinematic: 4–8K textures, complex shaders, full geometry. Game: 2K max typical (hero props 2K, small 512–1K),
+Cinematic: 4–8K textures, complex shaders, full geometry. Game: 1024 max for the user's assets (small props 512),
 standard PBR, baked normals, strict LODs. Keep texel density consistent across an asset.
 
 ## Scans (photogrammetry)

@@ -5,6 +5,8 @@ Facts every GTA V model needs, whether it is a vehicle, a prop or an MLO. Props 
 (Rockstar's vehicle conventions, CodeWalker dump tools). Interiors: then `fivem-mlo-workflow`. Rockstar's way is the
 default; check a vanilla asset instead of guessing.
 
+**Texture cap (user rule, every asset): no texture you ship is larger than 1024x1024.** Get sharpness from a densely packed atlas (pack by part shape, share mirrored halves, leave no empty space), never from a bigger file.
+
 ## Sollumz export
 
 - A texture's in-game name comes from `image.filepath` (basename, lowercased), not the image datablock name. For a
