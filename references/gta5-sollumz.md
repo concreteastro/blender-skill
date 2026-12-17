@@ -21,6 +21,14 @@ default; check a vanilla asset instead of guessing.
   group leaves it empty and the part stays on chassis, where turnOffBones can't hide it). Giving an object a fresh
   mesh (`o.data = new`, or a new LOD mesh) drops the groups: add the bone's group again for every LOD mesh.
 - A mesh used only by name (e.g. mod LODs kept in a custom prop) has no users and is purged on save: `use_fake_user`.
+- Sollumz exports per-corner loop normals, but it triangulates the evaluated mesh with `bmesh.ops.triangulate` first,
+  and custom normals on quads and ngons are re-read against the new triangles: corners come out several degrees off,
+  some flipped. In game this reads as blotchy, dirty-looking paint and dented glass; Blender previews never show it.
+  Before export, triangulate every LOD mesh yourself and set each corner's normal again from its (original face,
+  vertex) pair; then compare the exported XML normals with Blender's corner normals.
+- File memory: FiveM's 16 MiB limit is on the RSC7 resource sizes, not the size on disk. Read them from the header:
+  bytes 8-11 (virtual) and 12-15 (physical) are packed page flags; size =
+  `(b27 + 2*b26 + 4*b25 + 8*b24 + 16*bits17-23 + 32*bits11-16 + 64*bits7-10 + 128*bits5-6 + 256*b4) * (0x200 << (f & 0xF))`.
 
 ## Textures
 
